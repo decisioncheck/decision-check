@@ -1,0 +1,67 @@
+<DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Decision Check</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#0f0f0f;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+font-family:Arial,sans-serif;
+color:white;
+}
+
+.dot{
+width:20px;
+height:20px;
+background:xff1a1a;
+border-radius:50%;
+box-shadow:0 0 35px #ff1a1a;
+animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+0%{opacity:0.3;}
+50%{opacity:1;}
+100%{opacity:0.3;}
+}
+
+h1{
+margin-top:40px;
+font-size:55px;
+font-weight:600;
+}
+
+h2{
+margin-top:10px;
+font-weight:300;
+color:#999;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="dot"></div>
+
+<h1>Objaw jest widoczny</h1>h1>
+<h2>Przyczyna już nie</h2>
+
+</body>
+</html>
